@@ -147,12 +147,13 @@
         }
       });
     }, {
-      threshold: 0.1,
-      rootMargin: '0px 0px -50px 0px'
+      threshold: 0.05,
+      rootMargin: '0px 0px -20px 0px'
     });
 
     elements.fadeElements.forEach((el, index) => {
-      el.style.transitionDelay = `${index * 0.1}s`;
+      // Giảm delay giữa các elements (0.05s thay vì 0.1s)
+      el.style.transitionDelay = `${index * 0.05}s`;
       fadeObserver.observe(el);
     });
   }
