@@ -2,7 +2,7 @@
 
 Nền tảng ủng hộ cá nhân với cam kết minh bạch 100%.
 
-**Live:** [nuoitoi.khuong.dev](https://nuoitoi.khuong.dev)
+**Live:** [nuoitoi.vercel.app](https://nuoitoi.vercel.app)
 
 ## Tính năng
 
@@ -49,7 +49,7 @@ nuoitoi/
 
 ```bash
 # Clone repository
-git clone https://github.com/lamngockhuong/nuoitoi.git
+git clone https://github.com/sanglm2207/nuoitoi.git
 cd nuoitoi
 
 # Mở trực tiếp
@@ -70,7 +70,7 @@ Project đã cấu hình sẵn GitHub Actions. Mỗi khi push lên `main`, sẽ 
 1. Push code lên GitHub
 2. Vào **Settings > Pages**
 3. Source: **GitHub Actions**
-4. Custom domain: `nuoitoi.khuong.dev`
+4. Custom domain: `nuoitoi.vercel.app`
 
 **Cấu hình DNS:**
 
@@ -95,13 +95,13 @@ Format: `https://img.vietqr.io/image/{BANK_CODE}-{ACCOUNT_NUMBER}-compact.png`
 ### Momo
 
 ```html
-<a href="https://me.momo.vn/khuong" ...></a>
+<a href="https://me.momo.vn/sanglm2207" ...></a>
 ```
 
 ### Buy Me A Coffee
 
 ```html
-<a href="https://buymeacoffee.com/lamngockhuong" ...></a>
+<a href="https://buymeacoffee.com/sanglm2207" ...></a>
 ```
 
 ### Màu sắc
@@ -127,8 +127,8 @@ Chỉnh sửa CSS variables trong `css/styles.css`:
 
 ## Liên hệ
 
-- Email: [nuoitoi@khuong.dev](mailto:nuoitoi@khuong.dev)
-- Facebook: [lamngockhuong](https://facebook.com/lamngockhuong)
+- Email: [nuoitoi@vercel.app](mailto:kaidev99.pro@gmail.com)
+- Facebook: [Lại Minh Sáng](https://facebook.com/kaidev99)
 
 ## License
 
